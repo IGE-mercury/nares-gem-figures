@@ -1,0 +1,54 @@
+{
+  "title": "A Week Without Wind: figure code for an autumn atmospheric mercury minimum in Nares Strait",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Code of the article <i>A Week Without Wind: Investigating an Autumn Atmospheric Mercury Minimum in Nares Strait</i> (Mattio et al., submitted to Tellus B). See README.md. Overview of all records: <a href=\"https://doi.org/10.5281/zenodo.24686650\">10.5281/zenodo.24686650</a>.",
+  "creators": [
+    {
+      "name": "Mattio, Davide",
+      "affiliation": "Univ. Grenoble Alpes, CNRS, INRAE, IRD, Grenoble INP, IGE"
+    },
+    {
+      "name": "Dommergue, Aurélien",
+      "affiliation": "Univ. Grenoble Alpes, CNRS, INRAE, IRD, Grenoble INP, IGE"
+    },
+    {
+      "name": "Thomas, Jennie L.",
+      "affiliation": "Univ. Grenoble Alpes, CNRS, INRAE, IRD, Grenoble INP, IGE"
+    },
+    {
+      "name": "Koenig, Alkuin M.",
+      "affiliation": "Institute of Coastal Systems – Analysis and Modeling, Helmholtz-Zentrum Hereon"
+    },
+    {
+      "name": "Sonke, Jeroen E.",
+      "affiliation": "Géosciences Environnement Toulouse, CNRS/IRD, Université de Toulouse"
+    },
+    {
+      "name": "Angot, Hélène",
+      "affiliation": "Univ. Grenoble Alpes, CNRS, INRAE, IRD, Grenoble INP, IGE"
+    }
+  ],
+  "keywords": [
+    "atmospheric mercury",
+    "gaseous elemental mercury",
+    "Arctic",
+    "Nares Strait",
+    "fog",
+    "box model"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24686650",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24785046",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}

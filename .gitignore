@@ -1,0 +1,6 @@
+# inputs downloaded by code/00_download_data.py and outputs rebuilt by run.sh
+data/
+figures/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
